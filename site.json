@@ -1,7 +1,7 @@
 {
 	"site": "Jovan's personal site",
 	"site_short": "Jovan's site",
-	"copyright": "Copyright (c) 2024 Jovan Lanik",
+	"copyright": "Copyright (c) 2026 Jovan Lanik",
 	"template": "default.j2",
 	"host": {
 		"name": "neocities",
