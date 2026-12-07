@@ -20,6 +20,8 @@ def generate(args):
 
     main_out = main_dir.joinpath("deploy")
 
+    main_out.mkdir(exist_ok=True)
+
     for child in main_out.iterdir():
         if child.is_file():
             child.unlink()
